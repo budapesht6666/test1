@@ -1,0 +1,4 @@
+{
+  // Ensure the ESLint extension runs in the correct project folder
+  "eslint.workingDirectories": [{ "directory": "./mantine-todo", "changeProcessCWD": true }]
+}
